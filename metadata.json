@@ -1,0 +1,7 @@
+{
+  "name": "Gestionnaire de Produits Import/Export",
+  "description": "Une application professionnelle pour l'enregistrement de produits avec conversion de devises (Yuan/Kip), gestion des numéros de suivi (tracking) et analyse d'image assistée par IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
